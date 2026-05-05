@@ -1,59 +1,18 @@
-<h1 align="center">Hi 👋, I'm Sumukh S Kowshik</h1>
-<h3 align="center">MCA Graduate | Aspiring Software Engineer | Python Developer</h3>
+# 💫 About Me:
+🎓 I'm a Master of Computer Applications (MCA) student learning and working as a Full Stack Developer, specializing in the MERN Stack.
+
+
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sumukhskowshik/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sumukhskowshik110@gmail.com) 
+
+# 💻 Tech Stack:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=sumukhskowshik&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=sumukhskowshik&theme=vue-dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=sumukhskowshik&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=sumukhskowshik&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🚀 About Me
-- 🎓 MCA Graduate (2026)
-- 💻 Interested in **Software Development & Data Analytics**
-- 🛠️ Skilled in **Python, SQL & Web Development**
-- 📊 Exploring **BI Tools & Backend Development**
-- 🎯 Currently looking for **Software Engineer / Analyst roles**
-
----
-
-## 🧑‍💻 Tech Stack
-- 💡 Languages: Python, SQL, HTML, CSS
-- 🌐 Web: Flask, Basic Frontend Development
-- 🗄️ Database: MySQL
-- 📊 Tools: Power BI (Learning), Excel
-- ⚙️ Others: Git, GitHub
-
----
-
-## 📌 Projects
-Here are some of my key projects:
-
-### 💰 Freelancing Platform
-- Developed a web-based freelancing system
-- Features: Employer & Employee dashboards, project management
-
-### 🎮 Stack Game
-- Built an interactive browser-based game
-- Focused on UI, animations, and gameplay logic
-
-### 📊 Dashboard System
-- Created dashboards for managing employee/projects
-- Worked with structured data and UI design
-
-👉 *More projects coming soon...*
-
----
-
-## 📈 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sumukhskowshik&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sumukhskowshik&theme=tokyonight" />
-</p>
-
----
-
-## 🌐 Connect with Me
-- 💼 LinkedIn: https://www.linkedin.com/in/sumukhskowshik/
-- 🌍 Portfolio: https://sumukhskowshik.lovable.app/
-- 📧 Email: sumukhskowshik110@gmail.com
-
----
-
-## ⚡ Fun Fact
-I love building real-world projects and turning ideas into working applications 🚀
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
